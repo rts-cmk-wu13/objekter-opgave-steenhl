@@ -8,7 +8,7 @@
 - en javascript fil med data (`data.js`)
 - en javascript fil hvor du skal skrive din kode (`index.js`)
 - begge javascript filer er loadet i html
-
+ja da
 
 ## Opgavebeskrivelse
 - Som det første: Lav en branch til dit arbejde.
@@ -26,3 +26,4 @@
 - Commit og push ofte
 - Tænk over dine commit-beskeder. Din commit historik må gerne afspejle udviklingen i dit projekt med små beskrivelser. 
 - aflevér når dagen er gået ved at lave en pull-request.
+
